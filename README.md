@@ -18,7 +18,7 @@ flowchart TD
     B2 --> C
     B3 --> C
 
-    C[["30-dim normalized\nfeature vector"]]
+    C[["8-dim normalized\nfeature vector"]]
 
     C --> D["LightGBM scorer\nCalibrated P(fraud)"]
 
